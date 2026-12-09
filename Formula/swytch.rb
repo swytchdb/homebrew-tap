@@ -5,21 +5,21 @@
 class Swytch < Formula
   desc "Distributed cache and database with Redis, Memcached, and SQL frontends"
   homepage "https://github.com/swytchdb/swytch"
-  version "1.7.1"
+  version "1.8.0-rc1"
   license "AGPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/swytchdb/swytch/releases/download/v1.7.1/swytch_1.7.1_darwin_x86_64.tar.gz"
-      sha256 "bf7be727b4c8bdbab82aafb5ad3555283dfa2388e54feba3922c613e549dd0a0"
+      url "https://github.com/swytchdb/swytch/releases/download/v1.8.0-rc1/swytch_1.8.0-rc1_darwin_x86_64.tar.gz"
+      sha256 "fcd97aae57dd362946a8203e8a982f824bf1c811d000f7046864e42f3fd8d3f6"
 
       define_method(:install) do
         bin.install "swytch"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/swytchdb/swytch/releases/download/v1.7.1/swytch_1.7.1_darwin_arm64.tar.gz"
-      sha256 "50b1a3e2c67b4c277d29c9ce10c7bf46062a712e6051aa50a2dfea6c87ae06d1"
+      url "https://github.com/swytchdb/swytch/releases/download/v1.8.0-rc1/swytch_1.8.0-rc1_darwin_arm64.tar.gz"
+      sha256 "80a9d7461266ef5e375d48083b47aa6dad5e73b4de0783e5ad9709f47f054ffd"
 
       define_method(:install) do
         bin.install "swytch"
@@ -29,15 +29,15 @@ class Swytch < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/swytchdb/swytch/releases/download/v1.7.1/swytch_1.7.1_linux_x86_64.tar.gz"
-      sha256 "6d78edd101630801f44574270fffda9a0938f801b45fea61686d5db3c78ceef4"
+      url "https://github.com/swytchdb/swytch/releases/download/v1.8.0-rc1/swytch_1.8.0-rc1_linux_x86_64.tar.gz"
+      sha256 "673e40265d7d3bb57fe1a1446fd5423b083873fbbc7e88448aa03f676dbe2982"
       define_method(:install) do
         bin.install "swytch"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/swytchdb/swytch/releases/download/v1.7.1/swytch_1.7.1_linux_arm64.tar.gz"
-      sha256 "8ccb1b815f4f4b9b3858308fc9acc50ed0b4e92052dc1101a90d218b4eb5f99a"
+      url "https://github.com/swytchdb/swytch/releases/download/v1.8.0-rc1/swytch_1.8.0-rc1_linux_arm64.tar.gz"
+      sha256 "cb8a0df6af38b1098ef1e5e0001df2063cdb3891ad0f4b69ea7962bc0b10066a"
       define_method(:install) do
         bin.install "swytch"
       end
